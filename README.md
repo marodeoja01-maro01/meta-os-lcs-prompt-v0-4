@@ -22,3 +22,10 @@ LCS（レイヤー認知構造）は、文章に表れた認知の特徴や、�
 ## ライセンス
 
 [プロンプト原文](./LCS-Prompt-Ver.0.4.txt)は [CC BY-SA 4.0 国際](https://creativecommons.org/licenses/by-sa/4.0/) で公開します。クレジット表記：Meta-OS Project（[@marodeoja01-maro01](https://github.com/marodeoja01-maro01)）。改変して再配布する場合は変更を明示し、適用される継承条件に従ってください。
+
+
+## 研究仮説・未解決課題 / Research hypotheses and open questions
+
+判定プロンプトとは独立した[研究仮説・未解決課題の一覧](research/README.md)を設けました。最初の研究仮説は [H001：言語構造と認知重心の表出に関する仮説](research/H001_language_and_cognitive_expression.md) です（未検証）。仮説は今後も追加され、検証結果に応じて修正、統合、棄却される可能性があります。第三者による検証、反証、比較研究、派生研究、新しい観測指標の提案を歓迎します。
+
+The [research hypotheses and open questions index](research/README.md) is maintained independently of the assessment prompt. The first entry is [H001: Language Structure and the Expression of Cognitive Centers of Gravity](research/H001_language_and_cognitive_expression.md) (untested). Hypotheses may be added, revised, combined, or rejected in light of testing results. Independent testing, refutation, comparative and derivative research, and proposals for new observational indicators are welcome.
