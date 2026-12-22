@@ -7,6 +7,7 @@
 | 研究番号 | 仮説 | 状態 |
 | --- | --- | --- |
 | H001 | [言語構造と認知重心の表出に関する仮説](H001_language_and_cognitive_expression.md) | 未検証・研究仮説 |
+| H002 | [人間構造認知仮説（新構造主義）](H002_human_structural_cognition.md) | 未検証・基礎研究仮説 |
 
 ## 参加方法
 
@@ -21,6 +22,7 @@ This directory provides a space to publish and accumulate research hypotheses an
 | Research ID | Hypothesis | Status |
 | --- | --- | --- |
 | H001 | [Language Structure and the Expression of Cognitive Centers of Gravity](H001_language_and_cognitive_expression.md) | Untested research hypothesis |
+| H002 | [Human Structural Cognition Hypothesis (Neo-Structuralism)](H002_human_structural_cognition.md) | Untested foundational research hypothesis |
 
 ### How to contribute
 
