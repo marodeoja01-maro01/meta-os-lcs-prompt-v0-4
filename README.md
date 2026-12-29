@@ -31,4 +31,4 @@ LCS（レイヤー認知構造）は、文章に表れた認知の特徴や、�
 The [research hypotheses and open questions index](research/README.md) is maintained independently of the assessment prompt. The first entry is [H001: Language Structure and the Expression of Cognitive Centers of Gravity](research/H001_language_and_cognitive_expression.md) (untested). Hypotheses may be added, revised, combined, or rejected in light of testing results. Independent testing, refutation, comparative and derivative research, and proposals for new observational indicators are welcome.
 
 
-- [H002：人間構造認知仮説（新構造主義）](research/H002_human_structural_cognition.md)（未検証・基礎研究仮説）／[H002: Human Structural Cognition Hypothesis (Neo-Structuralism)](research/H002_human_structural_cognition.md) (Untested foundational research hypothesis)
+- [H002：人間構造認知仮説（新構造主義）](research/H002_human_structural_cognition.md)（独自基礎理論としての提示を撤回・研究経緯と観測課題の記録、未検証、2026-12-29）／[H002: Human Structural Cognition Hypothesis (Neo-Structuralism)](research/H002_human_structural_cognition.md) (Withdrawn as a proposed original foundational theory; research history and observational questions, untested, 2026-12-29)
